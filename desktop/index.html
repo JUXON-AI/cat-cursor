@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'">
+<title>桌面猫咪</title>
+<style>
+  html, body { margin: 0; overflow: hidden; background: transparent; pointer-events: none; }
+  canvas { position: fixed; top: 0; left: 0; width: 320px; height: 320px; }
+  /* Paw rings and the laser stay on the floor beneath every pet. */
+  #cat { z-index: 2; }
+  #laser { z-index: 1; top: -16px; left: -16px; width: 32px; height: 32px; will-change: transform; }
+  .ripple { z-index: 0; position: fixed; box-sizing: border-box; width: 84px; height: 32px; margin: -16px -42px;
+    border-radius: 50%; border: 2px solid #f6f6f3; background: #0001; box-shadow: 0 0 2px #0003; }
+</style>
+<body>
+<canvas id="laser" width="96" height="96" hidden></canvas>
+<canvas id="cat"></canvas>
+<script src="engine.js"></script>
+<script src="pose.js"></script>
+<script src="rig.js"></script>
+<script src="clips.js"></script>
+<script src="animals.js"></script>
+<script src="controller.js"></script>
+<script src="desktop.js"></script>
+</body>
+</html>

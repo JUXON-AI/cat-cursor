@@ -1,0 +1,248 @@
+{
+  "home": {
+    "byClip": {
+      "idle": {
+        "frames": 32,
+        "seconds": 4,
+        "poses": "b61f0abf73147bece46ffc845585231fbd292d6224c10d16acd8464db6251692",
+        "draw": "7c20439f7719f3034855973b0c92abd8c6f7e0aeb3641175b0602472a3db2e98"
+      },
+      "walk": {
+        "frames": 16,
+        "seconds": 0.72,
+        "poses": "3f09ab755f2491f827fe042ea0175141e2a00f6a7864187577b7aaa4a9a1ff6a",
+        "draw": "530e2ce690f958d7e55fcd2ae75db15efa72e358d5bfd9b11777c5a721c149cb"
+      },
+      "run": {
+        "frames": 12,
+        "seconds": 0.44,
+        "poses": "4fbb48885f04fc1f63f2ddf206d98fb19a5c787dc7f14ddd2cdc4d20ce50930b",
+        "draw": "a8e2c0838a680729e752f56d9105283158f93a1c1a474132bcd67bdec8059a77"
+      },
+      "sit": {
+        "frames": 32,
+        "seconds": 4,
+        "poses": "0618402e6b1e37bced3f30e8e50a6714af8ef61bd6ff151e8170e6eee34cf320",
+        "draw": "43ede65dc2c6ab06659000aaf0e738a9e38c28918bb808fcef2a54792c521b6c"
+      },
+      "loading": {
+        "frames": 32,
+        "seconds": 3.2,
+        "poses": "e435adfa6b92751f35fd2d313b17cea71558baf22fe9893381a0b20fa07f1f34",
+        "draw": "d436b5c3fc3c19d0e9af4ad315211a0cc79913a966e3d11744a7d0d61744ec7e"
+      },
+      "lieDown": {
+        "frames": 32,
+        "seconds": 2.1,
+        "poses": "cd3660659a3d29f22b8f99767118a8987be48b735a688cb8f11a381139581c75",
+        "draw": "64b765fabbef1deedddf7a9a911c2a26727538c44e5d8bdd4326b8721a92e591"
+      },
+      "sleep": {
+        "frames": 32,
+        "seconds": 3.6,
+        "poses": "59deb9ba163107042e7450841be7344a2d177390a6ebd25e575fb2878656b98e",
+        "draw": "8f2640713eed57edcca5b724ba38ffc2a79118173f48b4a9ae564c02e2552e49"
+      },
+      "wake": {
+        "frames": 42,
+        "seconds": 2.8,
+        "poses": "3700ea680f3930a30385c538ae93fa476bcd0446d412c661348262eee4c5dee4",
+        "draw": "b4e2e23fa79c3b57e5282273a14a3b7fe00051ea56b736a0ff98b11eabf31fab"
+      },
+      "pawLeft": {
+        "frames": 16,
+        "seconds": 0.42,
+        "poses": "57c771e77ee9e87cc4c49fe9db0808ba13b851fb134a911485fb0803cde8077e",
+        "draw": "dd6ad1d5c51ea1d0b9860ed01633d7cd70ff72d30b3b43f20460bd19871ccba2"
+      },
+      "pawRight": {
+        "frames": 16,
+        "seconds": 0.42,
+        "poses": "3cd50e92b678665cb2fdaa002fc6926132642fa77afbb233a67292567bb9b6df",
+        "draw": "54e7f4399a0236e82bed92d0d940e062075d0c501c835bd9d2f63651e0491618"
+      },
+      "pawBoth": {
+        "frames": 20,
+        "seconds": 0.52,
+        "poses": "4e702a43c5d0ab893f4c090a7b3f0c1bcc517f214be5616a45b899e5ebbd4ecc",
+        "draw": "3a2e5299de8af85186b8c6496fe8f94642c6710e5d28758afb104b85acec5eb0"
+      },
+      "spinFall": {
+        "frames": 48,
+        "seconds": 3.6,
+        "poses": "9856fc8382fd103d254049eb4871fd5652456050624f9794dda683c5ac867e42",
+        "draw": "bfe7750cdc5df9f4f0df387b3b97ae362820d8101b7ce36d106f392dc970ab3f"
+      },
+      "purr360": {
+        "frames": 40,
+        "seconds": 2.6,
+        "poses": "2dc3616459c9663b14deaaa983702a72ab4683be905818529fbfdb2a07fbf1c6",
+        "draw": "0f4c5f548e914466806d12bb7c8a56f37c358206d12a160ddd7966f11a71cd26"
+      },
+      "stretch": {
+        "frames": 24,
+        "seconds": 2.8,
+        "poses": "534d22bf1c1ff2f6720ddbd0609de27ed695032bc6642f69b4b9859c27a34694",
+        "draw": "9ea0eaa786460af73f964da7d5cc6ae8b5900241a75da25c7c91dccb832bbc65"
+      },
+      "meow": {
+        "frames": 28,
+        "seconds": 1.1,
+        "poses": "2e00e3b8fb8be1f7b47224309ac05986eac806890929a7b6d403ea1cd98db738",
+        "draw": "92ac0dd9afcada2c3ce5b9157216d37d8e121ce2d19a6714556ee9e52d8a5d49"
+      },
+      "roll": {
+        "frames": 24,
+        "seconds": 0.64,
+        "poses": "05b88dd9e46b3737c777635f7ff15b7ce67b61ad170a7f82abd96173fa04b035",
+        "draw": "69360962d178802bfe8e1b61b5c1df0804bfa6a8ab2749b6723ca96f7932cbc7"
+      }
+    },
+    "frameCount": 7136,
+    "drawCount": 256,
+    "frames": 6162,
+    "trajectory": "4ad954d766ee0af1a7db728b8763b30b140f479d2d266d5ee2f2a10b7ff00c2b",
+    "states": [
+      "idle",
+      "sit",
+      "lieDown",
+      "sleep",
+      "wake",
+      "run",
+      "walk",
+      "pawLeft",
+      "pawRight",
+      "pawBoth",
+      "roll",
+      "purr360",
+      "spinFall",
+      "loading",
+      "meow",
+      "stretch"
+    ],
+    "hits": 6
+  },
+  "play": {
+    "byClip": {
+      "idle": {
+        "frames": 32,
+        "seconds": 4,
+        "poses": "b61f0abf73147bece46ffc845585231fbd292d6224c10d16acd8464db6251692",
+        "draw": "7c20439f7719f3034855973b0c92abd8c6f7e0aeb3641175b0602472a3db2e98"
+      },
+      "walk": {
+        "frames": 16,
+        "seconds": 0.72,
+        "poses": "3f09ab755f2491f827fe042ea0175141e2a00f6a7864187577b7aaa4a9a1ff6a",
+        "draw": "530e2ce690f958d7e55fcd2ae75db15efa72e358d5bfd9b11777c5a721c149cb"
+      },
+      "run": {
+        "frames": 12,
+        "seconds": 0.44,
+        "poses": "4fbb48885f04fc1f63f2ddf206d98fb19a5c787dc7f14ddd2cdc4d20ce50930b",
+        "draw": "a8e2c0838a680729e752f56d9105283158f93a1c1a474132bcd67bdec8059a77"
+      },
+      "sit": {
+        "frames": 32,
+        "seconds": 4,
+        "poses": "0618402e6b1e37bced3f30e8e50a6714af8ef61bd6ff151e8170e6eee34cf320",
+        "draw": "43ede65dc2c6ab06659000aaf0e738a9e38c28918bb808fcef2a54792c521b6c"
+      },
+      "loading": {
+        "frames": 32,
+        "seconds": 3.2,
+        "poses": "e435adfa6b92751f35fd2d313b17cea71558baf22fe9893381a0b20fa07f1f34",
+        "draw": "d436b5c3fc3c19d0e9af4ad315211a0cc79913a966e3d11744a7d0d61744ec7e"
+      },
+      "lieDown": {
+        "frames": 32,
+        "seconds": 2.1,
+        "poses": "cd3660659a3d29f22b8f99767118a8987be48b735a688cb8f11a381139581c75",
+        "draw": "64b765fabbef1deedddf7a9a911c2a26727538c44e5d8bdd4326b8721a92e591"
+      },
+      "sleep": {
+        "frames": 32,
+        "seconds": 3.6,
+        "poses": "59deb9ba163107042e7450841be7344a2d177390a6ebd25e575fb2878656b98e",
+        "draw": "8f2640713eed57edcca5b724ba38ffc2a79118173f48b4a9ae564c02e2552e49"
+      },
+      "wake": {
+        "frames": 42,
+        "seconds": 2.8,
+        "poses": "3700ea680f3930a30385c538ae93fa476bcd0446d412c661348262eee4c5dee4",
+        "draw": "b4e2e23fa79c3b57e5282273a14a3b7fe00051ea56b736a0ff98b11eabf31fab"
+      },
+      "pawLeft": {
+        "frames": 16,
+        "seconds": 0.42,
+        "poses": "57c771e77ee9e87cc4c49fe9db0808ba13b851fb134a911485fb0803cde8077e",
+        "draw": "dd6ad1d5c51ea1d0b9860ed01633d7cd70ff72d30b3b43f20460bd19871ccba2"
+      },
+      "pawRight": {
+        "frames": 16,
+        "seconds": 0.42,
+        "poses": "3cd50e92b678665cb2fdaa002fc6926132642fa77afbb233a67292567bb9b6df",
+        "draw": "54e7f4399a0236e82bed92d0d940e062075d0c501c835bd9d2f63651e0491618"
+      },
+      "pawBoth": {
+        "frames": 20,
+        "seconds": 0.52,
+        "poses": "4e702a43c5d0ab893f4c090a7b3f0c1bcc517f214be5616a45b899e5ebbd4ecc",
+        "draw": "3a2e5299de8af85186b8c6496fe8f94642c6710e5d28758afb104b85acec5eb0"
+      },
+      "spinFall": {
+        "frames": 48,
+        "seconds": 3.6,
+        "poses": "9856fc8382fd103d254049eb4871fd5652456050624f9794dda683c5ac867e42",
+        "draw": "bfe7750cdc5df9f4f0df387b3b97ae362820d8101b7ce36d106f392dc970ab3f"
+      },
+      "purr360": {
+        "frames": 40,
+        "seconds": 2.6,
+        "poses": "2dc3616459c9663b14deaaa983702a72ab4683be905818529fbfdb2a07fbf1c6",
+        "draw": "0f4c5f548e914466806d12bb7c8a56f37c358206d12a160ddd7966f11a71cd26"
+      },
+      "stretch": {
+        "frames": 24,
+        "seconds": 2.8,
+        "poses": "534d22bf1c1ff2f6720ddbd0609de27ed695032bc6642f69b4b9859c27a34694",
+        "draw": "9ea0eaa786460af73f964da7d5cc6ae8b5900241a75da25c7c91dccb832bbc65"
+      },
+      "meow": {
+        "frames": 28,
+        "seconds": 1.1,
+        "poses": "2e00e3b8fb8be1f7b47224309ac05986eac806890929a7b6d403ea1cd98db738",
+        "draw": "92ac0dd9afcada2c3ce5b9157216d37d8e121ce2d19a6714556ee9e52d8a5d49"
+      },
+      "roll": {
+        "frames": 24,
+        "seconds": 0.64,
+        "poses": "05b88dd9e46b3737c777635f7ff15b7ce67b61ad170a7f82abd96173fa04b035",
+        "draw": "69360962d178802bfe8e1b61b5c1df0804bfa6a8ab2749b6723ca96f7932cbc7"
+      }
+    },
+    "frameCount": 7136,
+    "drawCount": 256,
+    "frames": 6162,
+    "trajectory": "43874851974496d3cd1ed88d190c6585e1c279e2fe5159d96bb37419c32ef77d",
+    "states": [
+      "idle",
+      "sit",
+      "lieDown",
+      "sleep",
+      "wake",
+      "run",
+      "walk",
+      "pawLeft",
+      "pawRight",
+      "pawBoth",
+      "roll",
+      "purr360",
+      "spinFall",
+      "loading",
+      "meow",
+      "stretch"
+    ],
+    "hits": 6
+  }
+}

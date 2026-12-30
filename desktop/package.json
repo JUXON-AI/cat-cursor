@@ -1,0 +1,6 @@
+{
+  "name": "cat-cursor-desktop",
+  "productName": "Cat Cursor Desktop",
+  "version": "1.0.0",
+  "main": "main.cjs"
+}

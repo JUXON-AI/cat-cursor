@@ -1,0 +1,15 @@
+{
+  "name": "cat-cursor-windows",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows desktop pet with a laser cursor",
+  "scripts": {
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1",
+    "start": "electron desktop",
+    "demo": "electron demo/render.cjs",
+    "test:web": "node web/tests/check.cjs && node web/tests/embed.cjs"
+  },
+  "devDependencies": {
+    "electron": "44.7.0"
+  }
+}

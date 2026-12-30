@@ -1,0 +1,4 @@
+node_modules/
+desktop/RedPoint.exe
+*.log
+*.tmp

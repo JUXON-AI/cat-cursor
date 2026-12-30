@@ -1,0 +1,56 @@
+const JV = catSounds;
+((JV.loops = {
+  roll: [0.1, 0.46],
+  purr: [0.1, 8.03263],
+  sleep: [0.1, 5.37363],
+  pant: [0.1, 2.02249],
+  dogsleep: [0.1, 5.93],
+  hamsleep: [0.1, 4.25333],
+  nibble: [0.1, 2.071],
+  munch: [0.1, 2.27601],
+  rabbitsleep: [0.1, 3.47172],
+}),
+  (JV.voices = {
+    cat: {
+      loud: ["meow1", "meow2", "meow3", "meow4"],
+      soft: ["mew1", "mew2"],
+      happy: "purr",
+      sleep: "sleep",
+    },
+    dog: {
+      loud: ["bark1", "bark2", "bark3", "bark4"],
+      soft: ["boof1", "boof2"],
+      happy: "pant",
+      sleep: "dogsleep",
+      again: 0.36,
+    },
+    hamster: {
+      loud: ["squeak1", "squeak2", "squeak3", "squeak4"],
+      soft: ["peep1", "peep2"],
+      happy: "nibble",
+      sleep: "hamsleep",
+      again: 0.3,
+    },
+    pug: {
+      loud: ["arf1", "arf2", "arf3"],
+      soft: ["boof1", "boof2"],
+      happy: "pant",
+      sleep: "dogsleep",
+      again: 0.36,
+    },
+    dachshund: {
+      loud: ["ruff1", "ruff2", "ruff3"],
+      soft: ["boof1", "boof2"],
+      happy: "pant",
+      sleep: "dogsleep",
+      again: 0.36,
+    },
+    rabbit: {
+      loud: ["thump1", "thump2", "thump3"],
+      soft: ["thumplow1", "thumplow2"],
+      happy: "munch",
+      sleep: "rabbitsleep",
+      wait: 0.1,
+      again: 0.36,
+    },
+  }));

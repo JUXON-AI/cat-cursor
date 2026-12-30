@@ -1,12 +1,12 @@
-# Cat Cursor Windows
+# 伴宠 · Cat Cursor
 
-Cat Cursor 是一套 Windows 动态鼠标皮肤。红色激光点标出点击位置，黑猫跟着光点跑，点击时拍爪，拖动时伸爪。右键单击托盘头像，可切换黑猫、橘猫、棕狗、巴哥犬、腊肠犬、金仓鼠和灰兔七款皮肤。
+移动鼠标，黑猫就会追着红色光点跑。单击时它会拍爪，拖动文件时会伸爪抓取。右键单击托盘头像，可以在黑猫、橘猫、棕狗、巴哥犬、腊肠犬、金仓鼠和灰兔这七只伴宠之间切换。
 
 [下载 Windows x64 便携版](https://github.com/JUXON-AI/cat-cursor-windows/releases/latest/download/CatCursor-Windows-x64.zip) · [下载全动作演示 MP4](https://github.com/JUXON-AI/cat-cursor-windows/releases/latest/download/cat-cursor.mp4) · [查看全部版本](https://github.com/JUXON-AI/cat-cursor-windows/releases)
 
-[![黑猫追光，七款鼠标皮肤的动作演示](demo/cover.jpg)](demo/cat-cursor.mp4)
+[![黑猫追光，七只伴宠的动作演示](demo/cover.jpg)](demo/cat-cursor.mp4)
 
-## 启用鼠标皮肤
+## 启动伴宠
 
 1. 下载 Windows x64 便携版，解压整个文件夹。
 2. 双击 **Start.cmd**，或打开 **runtime** 并运行 **CatCursor.exe**。
@@ -16,7 +16,7 @@ Cat Cursor 是一套 Windows 动态鼠标皮肤。红色激光点标出点击位
 
 ## 观看演示
 
-[黑猫追光](demo/cat-cursor.mp4) 是用鼠标皮肤的动画引擎渲染的 1080p 静音短片。前 12 秒由黑猫演示追光和拖动，随后展示七款皮肤的 16 组动作。画面里的文件是拖动示例。
+[黑猫追光](demo/cat-cursor.mp4) 是用伴宠的动画引擎渲染的 1080p 静音短片。前 12 秒由黑猫演示追光和拖动，随后展示七只伴宠的 16 组动作。画面里的文件是拖动示例。
 
 | 时间 | 内容 |
 | --- | --- |
@@ -46,7 +46,7 @@ npm start
 
 ## 网页试玩和测试
 
-用浏览器打开 [web/index.html](web/index.html) 的本地副本。网页版保留原项目的猫咪试玩、毛线球和虚拟文件。七款鼠标皮肤的切换功能在 Windows 桌面版中提供。
+用浏览器打开 [web/index.html](web/index.html) 的本地副本。网页版保留原项目的猫咪试玩、毛线球和虚拟文件。桌面版支持切换七只伴宠。
 
 运行 `node web/build.cjs` 可重新生成网页文件。用 Node.js 22.24.0 执行 `npm run test:web` 可复现原项目的动作基准和嵌入测试。Node.js 24 下原有的部分绘图哈希与基准不一致。
 

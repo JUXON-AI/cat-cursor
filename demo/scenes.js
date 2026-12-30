@@ -89,7 +89,7 @@ function marker(x,y) {
 }
 function masthead(title,tip,number,progress) {
   marker(111,76);text('CAT CURSOR',150,76,32,ink,800);
-  text('WINDOWS   /   鼠标皮肤',410,77,23,muted,600);
+  text('伴宠',410,77,23,muted,600);
   if(number) {
     text(String(number).padStart(2,'0'),1685,76,36,red,800);
     text('/  16',1748,77,27,muted);
@@ -106,8 +106,8 @@ function masthead(title,tip,number,progress) {
 function cover(t) {
   marker(185,283);text('CAT CURSOR',230,283,44);
   text('黑猫追光',150,474,160,ink,800);
-  text('Windows 鼠标皮肤',160,644,61,red,700);
-  text('7 款皮肤   /   16 组动作',164,762,40,muted,500);
+  text('伴宠',160,644,61,red,700);
+  text('7 只伴宠   /   16 组动作',164,762,40,muted,500);
   const p=ease(t/1.65)-ease((t-2.7)/1.3);
   const x=1010+323*p, y=880-53*Math.sin(p*Math.PI);
   const beat=(t-1.56)/motion.clips.pawRight.duration;
@@ -117,7 +117,7 @@ function cover(t) {
 }
 function outro(t) {
   marker(816,100);text('CAT CURSOR',855,100,35);
-  text('选一款鼠标皮肤',960,243,112,ink,800,'center');
+  text('选一只伴宠',960,243,112,ink,800,'center');
   text('右键单击托盘头像，随时切换',960,390,40,muted,500,'center');
   const p=clamp(t/3.6);
   const lx=90+1740*p,ly=825-57*Math.sin(p*tau);
@@ -152,7 +152,7 @@ function follow(t) {
   const n=Math.min(trace.length-1,Math.round(t*fps));
   const {px,py,pet}=trace[n];
   const drag=n>=130&&n<208;
-  masthead(t<4?'跟着红点跑':'拖动文件','黑猫皮肤    /    '+(t<4?'移动鼠标':'按住左键拖动，再松开'));
+  masthead(t<4?'跟着红点跑':'拖动文件','黑猫    /    '+(t<4?'移动鼠标':'按住左键拖动，再松开'));
   const item=n<130?trace[130]:drag?trace[n]:trace[208];
   const x=item.px,y=item.py+40;
   g.save();g.translate(x,y);g.rotate(drag?-.11:0);

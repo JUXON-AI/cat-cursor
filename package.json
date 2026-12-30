@@ -2,7 +2,7 @@
   "name": "cat-cursor-windows",
   "version": "1.0.1",
   "private": true,
-  "description": "Animated Windows mouse skins with a red laser pointer",
+  "description": "伴宠 · Cat Cursor",
   "scripts": {
     "build": "powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1",
     "start": "electron desktop",

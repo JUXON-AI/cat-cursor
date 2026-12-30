@@ -22,7 +22,7 @@ app.whenReady().then(async () => {
   } else {
     const ff = spawn('ffmpeg', ['-loglevel','error','-y','-f','image2pipe','-framerate', String(fps),
       '-vcodec','mjpeg','-i','pipe:0','-an','-c:v','libx264','-preset','fast','-crf','16',
-      '-pix_fmt','yuv420p','-movflags','+faststart','-metadata','title=黑猫追光 | Cat Cursor Windows 鼠标皮肤',movie],
+      '-pix_fmt','yuv420p','-movflags','+faststart','-metadata','title=黑猫追光 | 伴宠 · Cat Cursor',movie],
       {windowsHide:true, stdio:['pipe','ignore','inherit']});
     const done = once(ff,'close');
     for (let i=0;i<frames;i++) {

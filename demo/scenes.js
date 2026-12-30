@@ -19,7 +19,7 @@ const scenes = [
   ['roll','翻滚','滚动鼠标滚轮',3],
   ['purr360','招牌动作','轻轻来回移动鼠标',4],
   ['spinFall','转晕摔倒','快速大幅往返移动鼠标',4.5],
-  ['meow','叫唤与跺脚','托盘右键菜单  /  演示动作  /  静音',3],
+  ['meow','叫唤与跺脚','右键托盘头像，选择「演示动作」中的叫声或跺脚（静音）',3],
   ['loading','加载','托盘右键菜单  /  演示动作  /  加载',3.5],
   ['sit','坐下','把鼠标停在原地',4],
   ['lieDown','趴下','继续保持静止',3],
@@ -89,7 +89,7 @@ function marker(x,y) {
 }
 function masthead(title,tip,number,progress) {
   marker(111,76);text('CAT CURSOR',150,76,32,ink,800);
-  text('WINDOWS   /   桌面宠物',410,77,23,muted,600);
+  text('WINDOWS   /   鼠标皮肤',410,77,23,muted,600);
   if(number) {
     text(String(number).padStart(2,'0'),1685,76,36,red,800);
     text('/  16',1748,77,27,muted);
@@ -103,11 +103,22 @@ function masthead(title,tip,number,progress) {
   text(tip,1820,177,35,ink,500,'right');
   round(96,244,1728,2,1,'#cfcec1');
 }
-function cover(t,outro) {
-  const y=outro?243:250;
+function cover(t) {
+  marker(185,283);text('CAT CURSOR',230,283,44);
+  text('黑猫追光',150,474,160,ink,800);
+  text('Windows 鼠标皮肤',160,644,61,red,700);
+  text('7 款皮肤   /   16 组动作',164,762,40,muted,500);
+  const p=ease(t/1.65)-ease((t-2.7)/1.3);
+  const x=1010+323*p, y=880-53*Math.sin(p*Math.PI);
+  const beat=(t-1.56)/motion.clips.pawRight.duration;
+  const hit=beat>=0 && beat<1;
+  laser(x,y,2.8);
+  drawPet(0,hit?'pawRight':'idle',hit?beat:t/4,-.68+.51*p,1420,755,7.1);
+}
+function outro(t) {
   marker(816,100);text('CAT CURSOR',855,100,35);
-  text(outro?'一起去追光':'桌面追光记',960,y,124,ink,800,'center');
-  text(outro?'右键托盘头像，切换你的桌面伙伴':'七个角色  ·  十六组动作  ·  Windows 桌宠',960,390,40,muted,500,'center');
+  text('选一款鼠标皮肤',960,243,112,ink,800,'center');
+  text('右键单击托盘头像，随时切换',960,390,40,muted,500,'center');
   const p=clamp(t/3.6);
   const lx=90+1740*p,ly=825-57*Math.sin(p*tau);
   g.save();g.strokeStyle='#de7c615e';g.lineWidth=4;g.setLineDash([5,14]);g.lineCap='round';g.beginPath();
@@ -115,16 +126,16 @@ function cover(t,outro) {
   g.stroke();g.restore();
   for(let i=0;i<pets.length;i++) {
     const x=201+i*253;
-    const a=ease((t-.06*i)/1.2);
-    const phase=(t*1.4+i/7)%1;
-    const act=outro?'idle':a<.99?'walk':'idle';
-    drawPet(i,act,act==='idle'?(t/4+i/7)%1:phase,(lx-x)*.00046,x,701+9*Math.sin(i*2)+34*(1-a),2.43);
+    drawPet(i,'idle',(t/4+i/7)%1,(lx-x)*.00046,x,701+9*Math.sin(i*2),2.43);
     text(pets[i][1],x,951,31,ink,700,'center');
   }
   laser(lx,ly,2.2);
 }
+const layer=document.createElement('canvas');
+layer.width=stage.width;layer.height=stage.height;
+const cat=layer.getContext('2d',{willReadFrequently:true});
 const trace=[];
-selectPet(4);
+selectPet(0);
 const follower=CatController.create({x:352,y:722,scale:3.2});
 follower.setBounds(1920,1080);
 for(let i=0;i<chase*fps;i++){
@@ -141,7 +152,7 @@ function follow(t) {
   const n=Math.min(trace.length-1,Math.round(t*fps));
   const {px,py,pet}=trace[n];
   const drag=n>=130&&n<208;
-  masthead(t<4?'跟着红点跑':'抓住文件','腊肠犬    /    '+(t<4?'移动鼠标':'按住左键拖动，再松开'));
+  masthead(t<4?'跟着红点跑':'拖动文件','黑猫皮肤    /    '+(t<4?'移动鼠标':'按住左键拖动，再松开'));
   const item=n<130?trace[130]:drag?trace[n]:trace[208];
   const x=item.px,y=item.py+40;
   g.save();g.translate(x,y);g.rotate(drag?-.11:0);
@@ -149,9 +160,23 @@ function follow(t) {
   round(-40,-19,79,7,3,'#333839');round(-40,0,52,7,3,'#333839');
   text('TXT',0,62,28,red,800,'center');g.restore();
   text('note.txt',x,y+144,26,muted,500,'center');
-  selectPet(4);
-  rig.draw(g,pet.pose,{x:pet.x,y:pet.y,scale:pet.scale});
+  selectPet(0);
   laser(px,py,1.6);
+  cat.clearRect(0,0,layer.width,layer.height);
+  rig.draw(cat,pet.pose,{x:pet.x,y:pet.y,scale:pet.scale});
+  const spot=cat.getImageData(px-8,py-4,16,8);
+  if(spot.data.every((v,i)=>i%4!==3||v>=235)){
+    const fade=cat.createRadialGradient(px,py,0,px,py,32);
+    fade.addColorStop(0,'rgba(0,0,0,.88)');
+    fade.addColorStop(.5,'rgba(0,0,0,.48)');
+    fade.addColorStop(1,'transparent');
+    cat.save();
+    cat.globalCompositeOperation='destination-out';
+    cat.fillStyle=fade;
+    cat.fillRect(px-32,py-32,64,64);
+    cat.restore();
+  }
+  g.drawImage(layer,0,0);
 }
 function gallery(index,t) {
   const [id,title,tip,duration]=scenes[index];
@@ -193,9 +218,9 @@ function gallery(index,t) {
 function paint(i,proof=false) {
   const time=i/fps;
   g.drawImage(paper,0,0);
-  if(time<intro)cover(time,false);
+  if(time<intro)cover(time);
   else if(time<intro+chase)follow(time-intro);
-  else if(time>=end)cover(time-end,true);
+  else if(time>=end)outro(time-end);
   else{
     let t=time-intro-chase;
     for(let j=0;j<scenes.length;j++){

@@ -2,7 +2,7 @@
 
 移动鼠标，黑猫就会追着红色光点跑。单击时它会拍爪，拖动文件时会伸爪抓取。右键单击托盘头像，可以在黑猫、橘猫、棕狗、巴哥犬、腊肠犬、金仓鼠和灰兔这七只伴宠之间切换。
 
-[下载 Windows x64 便携版](https://github.com/JUXON-AI/cat-cursor-windows/releases/latest/download/CatCursor-Windows-x64.zip) · [下载全动作演示 MP4](https://github.com/JUXON-AI/cat-cursor-windows/releases/latest/download/cat-cursor.mp4) · [查看全部版本](https://github.com/JUXON-AI/cat-cursor-windows/releases)
+[下载 Windows x64 便携版](https://github.com/JUXON-AI/cat-cursor/releases/latest/download/CatCursor-Windows-x64.zip) · [下载全动作演示 MP4](https://github.com/JUXON-AI/cat-cursor/releases/latest/download/cat-cursor.mp4) · [查看全部版本](https://github.com/JUXON-AI/cat-cursor/releases)
 
 [![黑猫追光，七只伴宠的动作演示](demo/cover.jpg)](demo/cat-cursor.mp4)
 
